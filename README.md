@@ -11,6 +11,8 @@ Rufus: The Reliable USB Formatting Utility
 
 ![Rufus logo](https://raw.githubusercontent.com/pbatard/rufus/master/res/icons/rufus-128.png)
 
+![GitHub downloads](https://img.shields.io/github/downloads/AncientKira21/RufuSwift/total)
+
 Rufus is a utility that helps format and create bootable USB flash drives.
 
 Features
